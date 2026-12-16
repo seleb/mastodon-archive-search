@@ -1,3 +1,12 @@
+# [1.9.0](https://github.com/seleb/mastodon-archive-search/compare/v1.8.0...v1.9.0) (2026-12-16)
+
+
+### Features
+
+* add `accent-color` ([2b57b8f](https://github.com/seleb/mastodon-archive-search/commit/2b57b8fbd2dccf1d5c1d19019a527c45bf44d4cf))
+* improved prefix index strategy ([e719bef](https://github.com/seleb/mastodon-archive-search/commit/e719bef151c0e20b9c457d188b3b8fd003f51ba0))
+* update styles to be more similar to mastodon 5 ([1c55e72](https://github.com/seleb/mastodon-archive-search/commit/1c55e72c7bdb2d5b33dd4ed13a02e5f566ffd98c))
+
 # [1.8.0](https://github.com/seleb/mastodon-archive-search/compare/v1.7.0...v1.8.0) (2026-07-14)
 
 
