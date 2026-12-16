@@ -1,6 +1,7 @@
 import { IIndexStrategy } from 'js-search';
 
 export class PrefixIndexStrategyExtra implements IIndexStrategy {
+	// eslint-disable-next-line class-methods-use-this
 	expandToken(token: string): Array<string> {
 		let expandedTokens = [];
 
