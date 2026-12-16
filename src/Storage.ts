@@ -1,5 +1,5 @@
 import localForage from 'localforage';
-import pkg from '../package.json';
+import pkg from '../package.json' with { type: 'json' };
 import { Outbox } from './outbox';
 
 localForage.config({
