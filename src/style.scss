@@ -3,18 +3,18 @@
 :root {
 	color-scheme: light;
 	color: #000;
-	--light-gray: #ccc;
-	--dark-glass: #{color.scale(#000, $alpha: -90%)};
-	--extra-dark-glass: #{color.scale(#000, $alpha: -25%)};
-	--light-glass: #{color.scale(#fff, $alpha: -70%)};
+	--light-gray: #eae7f9;
+	--dark-glass: #{color.scale(#07060e, $alpha: -90%)};
+	--extra-dark-glass: #{color.scale(#07060e, $alpha: -25%)};
+	--light-glass: #{color.scale(#f9f7fc, $alpha: -70%)};
 
 	@media (prefers-color-scheme: dark) {
 		color-scheme: dark;
 		color: #fff;
-		--light-gray: #333;
-		--dark-glass: #{color.scale(#ccc, $alpha: -80%)};
-		--extra-dark-glass: #{color.scale(#fff, $alpha: -25%)};
-		--light-glass: #{color.scale(#000, $alpha: -80%)};
+		--light-gray: #3b394b;
+		--dark-glass: #{color.scale(#eeebf9, $alpha: -80%)};
+		--extra-dark-glass: #{color.scale(#f9f7fc, $alpha: -25%)};
+		--light-glass: #{color.scale(#07060e, $alpha: -80%)};
 	}
 
 	scrollbar-gutter: stable;
