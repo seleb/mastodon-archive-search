@@ -7,6 +7,7 @@
 	--dark-glass: #{color.scale(#07060e, $alpha: -90%)};
 	--extra-dark-glass: #{color.scale(#07060e, $alpha: -25%)};
 	--light-glass: #{color.scale(#f9f7fc, $alpha: -70%)};
+	accent-color: #705dd6;
 
 	@media (prefers-color-scheme: dark) {
 		color-scheme: dark;
@@ -15,6 +16,7 @@
 		--dark-glass: #{color.scale(#eeebf9, $alpha: -80%)};
 		--extra-dark-glass: #{color.scale(#f9f7fc, $alpha: -25%)};
 		--light-glass: #{color.scale(#07060e, $alpha: -80%)};
+		accent-color: #d1c7ff;
 	}
 
 	scrollbar-gutter: stable;
